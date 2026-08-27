@@ -1,0 +1,115 @@
+<!-- 声明文档类型为HTML5 -->
+<!DOCTYPE html>
+<!-- HTML文档的根元素，设置语言为英语 -->
+<html lang="en">
+
+<!-- 头部区域：包含文档的元数据和配置信息 -->
+<head>
+
+    <!-- 设置字符编码为UTF-8，支持中文等多语言字符 -->
+    <meta charset="UTF-8">
+    <!-- 设置视口，确保页面在移动设备上正确响应和缩放 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- 页面标题，显示在浏览器标签页上 -->
+    <title>todo</title>
+
+</head>
+
+<!-- 主体区域：包含页面可见内容 -->
+<body>
+
+    <!-- Todo应用的主容器 div ，class表示这个盒子的别名-->
+    <div class="todo_app">
+
+         <!-- 应用标题 div，显示 "xxx的Todo APP"这是一个新盒子 -->
+         <div class="title">xxx的Todo APP</div>
+
+        <div class="todo-form">
+            <input class="todo-input" type="text" placeholder="add a todo"/>
+            <div class="todo-button">Add Todo</div>
+        </div>
+
+    </div>
+
+
+<!-- CSS样式区域：定义页面元素的视觉样式 -->
+<style>
+
+    .todo-button{
+        width:100px;
+        height: 52px;
+        border-radius: 0 20px 20px 0;
+        line-height: 52px;
+        text-align: center;
+        background: linear-gradient(
+            to right,
+            rgb(113,65,168),
+            rgba(44,114,251,1)
+        );
+        cursor: pointer;
+        color: #ffff;
+    }
+
+    .todo-input{
+        border:1px solid #dfe1e5 ;
+        outline:none;
+        width:60%;
+        height:50px;
+        border-radius: 20px 0 0 20px;
+    }
+
+    .todo-form{
+        display: flex;
+        margin-top: 20px;
+        margin-left: 30px;
+    }
+
+    /* body元素的样式 */
+    body{
+        /* 背景设置为从紫色到蓝色的线性渐变 */
+        /* to right：渐变方向从左到右 */
+        /* rgb(113,65,168)：紫色起始色 */
+        /* rgba(44,114,251,1)：蓝色结束色，透明度为1 */
+        background:linear-gradient(to right,rgb(113,65,168),rgba(44,114,251,1)) ;
+    }
+    /* Todo应用容器的样式 */
+    .todo_app{
+        /* 宽度设置为页面宽度的98% */
+        width:98%;
+        /* 高度固定为500像素 */
+        height:500px;
+        /* 背景颜色设置为白色（#ffff） */
+        background-color: #ffff;
+        /* 边框圆角半径为5像素，创建圆角效果 */
+        border-radius: 5px;
+        /* 顶部外边距40像素，与页面顶部保持距离 */
+        margin-top: 40px;
+        /* 左侧外边距1%，使容器水平居中 */
+        margin-left: 1%;
+
+        /* 顶部内边距30像素 */
+        /* 在容器顶部创建30像素的内部空间 */
+        /* 让标题文字不会紧贴容器上边缘 */
+        padding-top: 30px;
+
+        /* 设置盒模型为border-box模式 */
+        /* 核心作用：让padding和border被包含在设定的高度(500px)内 */
+        /* 而不是向外扩展增加总高度 */
+        /* 如果不加这行，总高度会变成500+30=530px */
+        /* 加上这行，总高度保持500px，内容区自动压缩到470px */
+        box-sizing: border-box;
+    }
+    /* 标题的样式 */
+    .title{
+        /* 字体大小设置为30像素 */
+        font-size:30px ;
+        font-weight: 700;
+        text-align: center;
+    }
+</style>
+
+</body>
+
+
+<!-- HTML文档结束标签 -->
+</html>
